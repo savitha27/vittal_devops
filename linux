@@ -1,0 +1,2 @@
+• Kernel: The core component that manages hardware resources—such as CPU, memory, storage, and devices—and connects hardware with software.
+• System User Space & Shell: Includes command-line shells (like Bash), background services (daemons), system utilities (such as GNU tools), and package managers to install or update software.
