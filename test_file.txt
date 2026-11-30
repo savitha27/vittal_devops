@@ -1,1 +1,2 @@
-GitHub is where people build software. More than 225 million people use GitHub to discover, fork, and contribute to over 800 projects.
+GitHub is where people build software. More than 225 million people use GitHub to discover, fork, and contribute to over 800 million projects. GitHub is a cloud-based developer platform built on the Git version control system for hosting, managing, and collaborating on software code.
+
